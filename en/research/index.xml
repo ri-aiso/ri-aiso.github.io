@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Research on RI-AISO Lab</title>
+		<link>https://ri-aiso.github.io/en/research/</link>
+		<description>Recent content in Research on RI-AISO Lab</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 06 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/en/research/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Risk Analytics</title>
+				<link>https://ri-aiso.github.io/en/research/risk-analytics/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/risk-analytics/</guid>
+				<description>&lt;p&gt;We study operational risk modelling, safety assessment for eVTOL crossing the runway extended centreline, risk assessment for UAV operations over land and sea, and risk-calibration methods, building quantifiable and interpretable risk baselines and safety thresholds.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Safe Separation</title>
+				<link>https://ri-aiso.github.io/en/research/safe-separation/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/safe-separation/</guid>
+				<description>&lt;p&gt;We study unified separation assurance for multiple UAVs, separation standards and tactical thresholds, conflict detection and resolution, and fault-aware separation maintenance, establishing a mapping from operational risk to safe separation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Intelligent Operations</title>
+				<link>https://ri-aiso.github.io/en/research/intelligent-operations/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/intelligent-operations/</guid>
+				<description>&lt;p&gt;We study low-altitude route network configuration, UAM network planning, dynamic collision avoidance and traffic decision-making with AI and optimisation, improving efficiency and network resilience for large-scale heterogeneous flights.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Heterogeneous Collaboration</title>
+				<link>https://ri-aiso.github.io/en/research/heterogeneous-collaboration/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/heterogeneous-collaboration/</guid>
+				<description>&lt;p&gt;We study collaboration among manned/unmanned aircraft, eVTOL, UAVs and ground systems, covering two-layer low-altitude logistics networks, multimodal interconnection and heterogeneous interoperability for integrated airspace operations.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

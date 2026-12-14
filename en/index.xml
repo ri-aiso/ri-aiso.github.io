@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>RI-AISO Lab</title>
+		<link>https://ri-aiso.github.io/en/</link>
+		<description>Recent content on RI-AISO Lab</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/en/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Risk Analytics</title>
+				<link>https://ri-aiso.github.io/en/research/risk-analytics/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/risk-analytics/</guid>
+				<description>&lt;p&gt;We study operational risk modelling, safety assessment for eVTOL crossing the runway extended centreline, risk assessment for UAV operations over land and sea, and risk-calibration methods, building quantifiable and interpretable risk baselines and safety thresholds.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Chen Han</title>
+				<link>https://ri-aiso.github.io/en/team/chenhan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/chenhan/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2024), College of Air Traffic Management. Achievements: First-class Academic Scholarship (2024); National Scholarship.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Yifei Zhao</title>
+				<link>https://ri-aiso.github.io/en/team/zhaoyf/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/zhaoyf/</guid>
+				<description>&lt;p&gt;Prof. Yifei Zhao is a PhD supervisor and Professor at CAUC, serving as Member of the Standing Committee of the Party Committee and United Front Work Minister. He is a National &amp;ldquo;Ten-Thousand-Talents Plan&amp;rdquo; Science and Technology Innovation Leading Talent, a Ministry of Science and Technology Young and Mid-Career Innovation Leading Talent, and a CAAC Science and Technology Innovation Leading Talent. He directs one national ATC-committee, one Tianjin municipal, and one CAAC key laboratory.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Ziyan Chen</title>
+				<link>https://ri-aiso.github.io/en/team/chenziyan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/chenziyan/</guid>
+				<description>&lt;p&gt;Ph.D. student (Class of 2025), College of Transportation Science and Engineering.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Publications&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Chen, Z., Xiao, X., Liu, M., Zhao, D., &amp;amp; Low, K. H. (2026). A preliminary framework for UAV separation minima and tactical thresholds. In AIAA AVIATION Forum. &lt;a href=&#34;https://doi.org/10.2514/6.2026-4077&#34;&gt;https://doi.org/10.2514/6.2026-4077&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Chen, Z., Zhao, Y., Wang, X., Dai, W., &amp;amp; Low, K. H. (2026). Unified separation assurance for multi-UAV operations: Risk-calibrated baselines and fault-aware adaptive resolution. In Proceedings of the 35th Congress of the International Council of the Aeronautical Sciences (ICAS 2026).&lt;/li&gt;&#xA;&lt;li&gt;Wang, X., &amp;amp; Chen, Z. (2023). Airport visibility detection from video images based on U-ResNet. Computer Simulation, 40(2), 52–56, 389.&lt;/li&gt;&#xA;&lt;li&gt;Wang, X., Chen, Z., &amp;amp; Liu, Y. (2022). Evaluation of ATC surveillance information quality based on combination weighting. China Safety Science Journal, 32(1), 41–50.&lt;/li&gt;&#xA;&lt;li&gt;Wang, X., Chen, Z., &amp;amp; Li, K. (2022). Quantifying the resilience performance of airport flight operation to severe weather. Aerospace, 9(7), Article 344.&lt;/li&gt;&#xA;&lt;li&gt;Wang, X., Shi, Z., &amp;amp; Chen, Z. (2021). Motif identification and subgraph resilience assessment of air traffic networks. Acta Aeronautica et Astronautica Sinica, 42(7), 558–568.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>Safe Separation</title>
+				<link>https://ri-aiso.github.io/en/research/safe-separation/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/safe-separation/</guid>
+				<description>&lt;p&gt;We study unified separation assurance for multiple UAVs, separation standards and tactical thresholds, conflict detection and resolution, and fault-aware separation maintenance, establishing a mapping from operational risk to safe separation.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Xin An</title>
+				<link>https://ri-aiso.github.io/en/team/anxin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/anxin/</guid>
+				<description>&lt;p&gt;Ph.D. student (Class of 2026), College of Air Traffic Management.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Publications&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Wei Zhiqiang, An Xin. Value-iteration-based dynamic collision avoidance optimization for UAVs. Journal of Traffic and Transportation Engineering, 2026.&lt;/li&gt;&#xA;&lt;li&gt;Wei Zhiqiang, An Xin. Safety region calculation for eVTOL crossing the airport glide slope. Flight Dynamics, 2026.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;strong&gt;Patent&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Civil Aviation University of China. A safety assessment method for eVTOL aircraft crossing the runway extended centerline: 202511554327.8[P]. 2026-02-06.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;strong&gt;Scholarships&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;First-class Graduate Entrance Scholarship and First-class Graduate Academic Scholarship, CAUC.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Xinglong Wang</title>
+				<link>https://ri-aiso.github.io/en/team/wangxl/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/wangxl/</guid>
+				<description>&lt;p&gt;Xinglong Wang is a Professor and MSc Supervisor, a CAAC Science and Technology Innovation Top-Young Talent, an Outstanding Young Scholar of the Electronic Systems &amp;amp; ATC Branch of the Chinese Society of Aeronautics and Astronautics, and a CAUC Blue-Sky Young Scholar. He directs the CAAC Connected Aviation Network Key Laboratory.&lt;/p&gt;&#xA;&lt;p&gt;He has long worked on aviation complex-network situational awareness, smart connected-aviation-network operation, and low-altitude operation support. He has led two National Key R&amp;amp;D Program tasks and two NSFC General Program projects, published over 50 papers, and been granted eight invention patents; his work won the China Intelligent Transportation Society Science &amp;amp; Technology Second Prize (ranked 1st) and several CAAC awards.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Yangnan Hao</title>
+				<link>https://ri-aiso.github.io/en/team/haoyangnan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/haoyangnan/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Air Traffic Management. Achievements: First-class Academic Scholarship (2025–2026).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Intelligent Operations</title>
+				<link>https://ri-aiso.github.io/en/research/intelligent-operations/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/intelligent-operations/</guid>
+				<description>&lt;p&gt;We study low-altitude route network configuration, UAM network planning, dynamic collision avoidance and traffic decision-making with AI and optimisation, improving efficiency and network resilience for large-scale heterogeneous flights.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kin Huat Low</title>
+				<link>https://ri-aiso.github.io/en/team/low/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/low/</guid>
+				<description>&lt;p&gt;Prof. Kin Huat Low is a Distinguished Professor at the Research Institute for Airspace Integrated Safe Operations (RI-AISO), Civil Aviation University of China.&lt;/p&gt;&#xA;&lt;p&gt;Before joining CAUC, he was a Professor (1988–2023) in the School of Mechanical and Aerospace Engineering at Nanyang Technological University (NTU), Singapore, and served as Program Director (2018–2023) of the UAV Systems Program at NTU&amp;rsquo;s Air Traffic Management Research Institute (ATMRI).&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Honors and appointments&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Honorary Member, Global UTM Association, Switzerland&lt;/li&gt;&#xA;&lt;li&gt;Ranked among the World&amp;rsquo;s Top 2% Scientists (2019–2025), Stanford University&lt;/li&gt;&#xA;&lt;li&gt;Principal Investigator (2000–2023): completed 22 research projects with cumulative funding exceeding S$25 million&lt;/li&gt;&#xA;&lt;li&gt;Associate Editor (2000–2023) for 15 international journals across different fields&lt;/li&gt;&#xA;&lt;li&gt;Honorary Fellow, Singapore Institute of Aerospace Engineers&lt;/li&gt;&#xA;&lt;li&gt;Technical Reviewer for the Enterprise Development Grant (Collaborative Innovation Projects), Enterprise Singapore&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Additional contact&lt;/strong&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Xinlei Wang</title>
+				<link>https://ri-aiso.github.io/en/team/wangxinlei/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/wangxinlei/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Air Traffic Management.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Heterogeneous Collaboration</title>
+				<link>https://ri-aiso.github.io/en/research/heterogeneous-collaboration/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/research/heterogeneous-collaboration/</guid>
+				<description>&lt;p&gt;We study collaboration among manned/unmanned aircraft, eVTOL, UAVs and ground systems, covering two-layer low-altitude logistics networks, multimodal interconnection and heterogeneous interoperability for integrated airspace operations.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Rui Liu</title>
+				<link>https://ri-aiso.github.io/en/team/liurui/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/liurui/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Air Traffic Management. Achievements: two AIAA conference papers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Wei Dai</title>
+				<link>https://ri-aiso.github.io/en/team/dai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/dai/</guid>
+				<description>&lt;p&gt;Wei Dai, Ph.D., Professor, Doctoral Supervisor, and a CAUC Young Top Talent. He received his Ph.D. from the School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore, and his B.Sc. and M.Sc. from the School of Automation, Tianjin University.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Lichao Wang, Ph.D.</title>
+				<link>https://ri-aiso.github.io/en/team/wanglc/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/wanglc/</guid>
+				<description>&lt;p&gt;Lichao Wang is an Associate Professor and MSc Supervisor. He received his Ph.D. in Transportation Engineering from Southeast University in December 2024, spent 2022.10–2023.10 as a joint-training Ph.D. student at Chalmers University of Technology, Sweden, and joined CAUC in December 2024.&lt;/p&gt;&#xA;&lt;p&gt;His main research directions are air-ground cooperative control, urban logistics UAV delivery systems, and eVTOL operation planning. He has published nearly 20 papers in venues including IEEE T-ITS, the Journal of Intelligent Transportation Systems, China Journal of Highway and Transport, and the Journal of Traffic and Transportation Engineering, as well as TRB, and has been granted over 10 national invention patents.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Siyu Wang</title>
+				<link>https://ri-aiso.github.io/en/team/wangsiyu/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/wangsiyu/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Air Traffic Management. Achievements: First-class Entrance Scholarship (2025), CAUC.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Jing Wang</title>
+				<link>https://ri-aiso.github.io/en/team/wangjing/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/wangjing/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Air Traffic Management. Achievements: Third-class Graduate Entrance Scholarship and Third-class Graduate Academic Scholarship, CAUC.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Disheng Zhao</title>
+				<link>https://ri-aiso.github.io/en/team/zhaodisheng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/zhaodisheng/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Aeronautical Engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Gaoyang Jiang</title>
+				<link>https://ri-aiso.github.io/en/team/jiang/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/jiang/</guid>
+				<description>&lt;p&gt;Gaoyang Jiang works on air traffic management system simulation, including tower-operation behavior simulation, close-parallel-runway capacity modeling, and large-scale trajectory optimization based on air traffic complexity.&lt;/p&gt;&#xA;&lt;p&gt;Photo, title, and full biography to be provided.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Kaixin Zhang</title>
+				<link>https://ri-aiso.github.io/en/team/zhangkaixin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/zhangkaixin/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Aeronautical Engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Yanpeng Zhao</title>
+				<link>https://ri-aiso.github.io/en/team/zhaoyanpeng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/zhaoyanpeng/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2025), College of Aeronautical Engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Xueni Hong</title>
+				<link>https://ri-aiso.github.io/en/team/hongxueni/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/hongxueni/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2026), College of Air Traffic Management. Achievements: First-class Graduate Entrance Scholarship, CAUC.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Xian Gui</title>
+				<link>https://ri-aiso.github.io/en/team/guixian/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/guixian/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2026), College of Air Traffic Management.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Zhiming Ma</title>
+				<link>https://ri-aiso.github.io/en/team/mazhiming/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/mazhiming/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2026), College of Aeronautical Engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Zeyang Hou</title>
+				<link>https://ri-aiso.github.io/en/team/houzeyang/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/houzeyang/</guid>
+				<description>&lt;p&gt;Master&amp;rsquo;s student (Class of 2026), College of Aeronautical Engineering.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Yongfeng Zhu</title>
+				<link>https://ri-aiso.github.io/en/team/zhuyongfeng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/team/zhuyongfeng/</guid>
+				<description>&lt;p&gt;First-year academic Master&amp;rsquo;s student in Transportation Engineering, College of Air Traffic Management.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ASSET 2027 Call For Paper</title>
+				<link>https://ri-aiso.github.io/en/conferences/asset-2027/call-for-papers/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/conferences/asset-2027/call-for-papers/</guid>
+				<description>ASSET 2027 — Autonomous Systems for Sustainable &amp;amp; Emerging Transport, October 2027.</description>
+			</item>
+			<item>
+				<title>2026 Graduate Students Visit Labs at Central South University and NUDT in Changsha</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-11-02-changsha-visit/</link>
+				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-11-02-changsha-visit/</guid>
+				<description>On November 2–3, Prof. Kin Huat Low led four first-year master&amp;rsquo;s students to the UAV laboratory of Central South University and the College of Intelligent Science of NUDT for talks and academic exchange.</description>
+			</item>
+			<item>
+				<title>2026 Graduate Students Attend Interdiscipline 2026</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-10-30-iccs/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-10-30-iccs/</guid>
+				<description>Prof. Kin Huat Low led four first-year master&amp;rsquo;s students to Zhangjiajie, Hunan for Interdiscipline 2026, guiding them through English academic presentations and broadening their international perspective.</description>
+			</item>
+			<item>
+				<title>Mid-Autumn Festival Celebration</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-09-24-midautumn/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-09-24-midautumn/</guid>
+				<description>RI-AISO faculty and students gathered to celebrate the Mid-Autumn Festival, sharing mooncakes and fruit while chatting about study and life.</description>
+			</item>
+			<item>
+				<title>2025 PhD Student Ziyan Chen Attends the 35th ICAS in Sydney</title>
+				<link>https://ri-aiso.github.io/en/news/2026-09-18-icas/</link>
+				<pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/news/2026-09-18-icas/</guid>
+				<description>From September 13 to 18, 2026, Prof. Wei Dai, Prof. Kin Huat Low and first-year PhD student Ziyan Chen attended the 35th Congress of the International Council of the Aeronautical Sciences (ICAS 2026) in Sydney, Australia; Chen presented her paper as first author.</description>
+			</item>
+			<item>
+				<title>Inaugural ASSET 2026 Workshop Held in Tianjin</title>
+				<link>https://ri-aiso.github.io/en/news/2026-07-18-asset/</link>
+				<pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/news/2026-07-18-asset/</guid>
+				<description>The inaugural Autonomous Systems for Sustainable &amp;amp; Emerging Transport 2026 (ASSET 2026) workshop was held in Tianjin on July 17–18, 2026, co-hosted by CAUC&amp;rsquo;s College of Air Traffic Management and RI-AISO with Tsinghua University&amp;rsquo;s School of Vehicle and Mobility, bringing together more than 150 experts, delegates and young scholars.</description>
+			</item>
+	</channel>
+</rss>

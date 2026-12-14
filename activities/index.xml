@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>科研活动 on RI-AISO 实验室</title>
+		<link>https://ri-aiso.github.io/activities/</link>
+		<description>Recent content in 科研活动 on RI-AISO 实验室</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/activities/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026级研究生赴长沙中南大学与国防科技大学实验室交流学习</title>
+				<link>https://ri-aiso.github.io/activities/2026-11-02-changsha-visit/</link>
+				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-11-02-changsha-visit/</guid>
+				<description>11 月 2 日至 3 日，罗锦发教授率四名研一同学访问中南大学无人机实验室与国防科技大学智能科学学院，开展专题报告与学术交流。</description>
+			</item>
+			<item>
+				<title>2026级研究生参加2026国际交叉学大会</title>
+				<link>https://ri-aiso.github.io/activities/2026-10-30-iccs/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-10-30-iccs/</guid>
+				<description>罗锦发老师率桂贤、朱永峰、马芝明、侯泽阳四名研一同学赴湖南张家界参加 2026 国际交叉学大会，带领学生听取英文学术报告、拓宽国际视野。</description>
+			</item>
+			<item>
+				<title>庆祝中秋佳节</title>
+				<link>https://ri-aiso.github.io/activities/2026-09-24-midautumn/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-09-24-midautumn/</guid>
+				<description>RI-AISO 师生齐聚一堂，举办中秋佳节庆祝活动，老师们准备月饼和水果，与同学们畅聊学习生活、分享美食。</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>News on RI-AISO Lab</title>
+		<link>https://ri-aiso.github.io/en/news/</link>
+		<description>Recent content in News on RI-AISO Lab</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/en/news/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2025 PhD Student Ziyan Chen Attends the 35th ICAS in Sydney</title>
+				<link>https://ri-aiso.github.io/en/news/2026-09-18-icas/</link>
+				<pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/news/2026-09-18-icas/</guid>
+				<description>From September 13 to 18, 2026, Prof. Wei Dai, Prof. Kin Huat Low and first-year PhD student Ziyan Chen attended the 35th Congress of the International Council of the Aeronautical Sciences (ICAS 2026) in Sydney, Australia; Chen presented her paper as first author.</description>
+			</item>
+			<item>
+				<title>Inaugural ASSET 2026 Workshop Held in Tianjin</title>
+				<link>https://ri-aiso.github.io/en/news/2026-07-18-asset/</link>
+				<pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/news/2026-07-18-asset/</guid>
+				<description>The inaugural Autonomous Systems for Sustainable &amp;amp; Emerging Transport 2026 (ASSET 2026) workshop was held in Tianjin on July 17–18, 2026, co-hosted by CAUC&amp;rsquo;s College of Air Traffic Management and RI-AISO with Tsinghua University&amp;rsquo;s School of Vehicle and Mobility, bringing together more than 150 experts, delegates and young scholars.</description>
+			</item>
+	</channel>
+</rss>

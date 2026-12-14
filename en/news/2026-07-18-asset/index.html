@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inaugural ASSET 2026 Workshop Held in Tianjin | RI-AISO Lab</title>
+  <style>
+    :root {
+      --navy: #0096BE;
+      --navy-dark: #001E78;
+      --navy-light: #00B0D9;
+      --text: #1a1a2e;
+      --text-soft: #4a5568;
+      --line: #d9e0e8;
+      --bg: #fff;
+      --bg-alt: #f5f7fa;
+      --accent: #ee6c4d;
+      --accent-dark: #d65a3c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text); background: var(--bg); line-height: 1.7;
+    }
+    a { color: var(--navy); text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+     
+    header {
+      background: #fff;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-top { display: flex; align-items: center; justify-content: space-between; height: 150px; max-width: 1100px; }
+    .nav-bottom { display: flex; align-items: center; height: 64px; max-width: 1100px; }
+    .brandlock { width: 100%; justify-content: space-between;
+      display: flex; align-items: center; gap: 0px; text-decoration: none;
+    }
+    .brand-badge-link, .brand-link { display: flex; align-items: center; line-height: 0; }
+    .brand-text { display: flex; flex-direction: row; align-items: center; gap: 0px; line-height: 0; margin-left: -20px; }
+    .brand-lock { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; width: 315px; }
+    .brand-upper { height: 84px; width: auto; display: block; }
+    .brand-en span { display: block; }
+    .brand-en span:nth-child(3) { padding-left: 8px; }
+    .brand-en-center { text-align: center; padding-right: 40px; }
+    .brand-en { width: auto; margin-left: -20px; padding-left: 0; text-align: left; font-size: 11px; line-height: 1.05; transform: translateY(4px); color: var(--navy-dark); letter-spacing: .3px; font-weight: 500; }
+    .brand-lower { height: 18.5px; width: auto; display: block; align-self: flex-start; margin-left: -50px; }
+    .brand-badge { height: 124px; width: auto; display: block; margin-left: 0; }
+    nav ul { display: flex; gap: 50px; list-style: none; }
+    nav a { font-size: 20px; color: #555; font-weight: 500; padding: 8px 0; border-bottom: none; }
+
+    nav li { position: relative; }
+    .has-dropdown .caret { font-size: 10px; margin-left: 2px; color: #999; }
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #fff;
+      min-width: 160px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+      border-radius: 6px;
+      padding: 6px 0;
+      z-index: 200;
+      list-style: none;
+    }
+    .dropdown li { display: block; }
+    .dropdown a {
+      display: block;
+      padding: 10px 18px;
+      font-size: 15px !important;
+      color: #444 !important;
+      white-space: nowrap;
+      border-bottom: none !important;
+    }
+    .dropdown a:hover { color: var(--navy) !important; background: #f5f9fd; }
+    nav li.has-dropdown:hover > .dropdown { display: block; }
+
+    nav a:hover, nav a.active { color: var(--accent); }
+     
+    .header-line { height: 4px; background: linear-gradient(90deg, #4a90d9 0%, #35a17a 55%, #2d9a6e 100%); }
+     
+    .nav-search-btn {
+      width: 40px; height: 40px; margin-left: auto; padding: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: none; border: none; border-radius: 0; cursor: pointer;
+      color: #333; transition: color .2s ease;
+    }
+    .nav-search-btn:hover { color: var(--accent); }
+    .nav-search-btn svg { width: 24px; height: 24px; }
+
+     
+    .search-modal {
+      position: fixed; inset: 0; z-index: -99; visibility: hidden;
+      background: #fff; overflow: scroll;
+      transform: scale(0); transform-origin: top right;
+      transition: transform .28s ease, visibility .28s ease;
+    }
+    .search-modal.open { transform: scale(1); visibility: visible; z-index: 1000; }
+    .search-modal .container { padding-top: 70px; }
+    .search-header {
+      position: sticky; top: 0; z-index: 5;
+      background: #fff; border-bottom: 1px solid var(--line);
+      padding: 2rem 0 1rem;
+    }
+    .search-header-top {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 1.25rem;
+    }
+    .search-header h1 { margin: 0; font-size: 30px; color: var(--navy-dark); line-height: 1; }
+    .search-close {
+      width: 42px; height: 42px; border: 0; border-radius: 50%; cursor: pointer;
+      background: #495057; color: #fff; font-size: 22px; line-height: 1;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s ease;
+    }
+    .search-close:hover { background: #343a40; }
+    #search-box { position: relative; margin-bottom: 0.5rem; }
+    #search-box .search-magnifier {
+      position: absolute; left: 16px; top: 50%; transform: translateY(-50%);
+      width: 17px; height: 17px; color: var(--text-soft); opacity: .6; pointer-events: none;
+    }
+    #search-query {
+      width: 100%; box-sizing: border-box;
+      border: 1px solid #dedede; border-radius: 20px;
+      padding: 13px 20px 13px 46px;
+      font-size: 15px; color: #495057; background: #fff;
+      line-height: 1.4; outline: none; -webkit-appearance: none; appearance: none;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    #search-query::placeholder { color: #9aa0a6; }
+    #search-query:focus {
+      border-color: #1565c0;
+      box-shadow: 0 0 0 3px rgba(33, 126, 231, .35);
+    }
+    .search-hits { padding: 1.25rem 0 3rem; }
+    .search-item { display: block; padding: 14px 16px; border-bottom: 1px solid var(--line); border-radius: 8px; }
+    .search-item:hover, .search-item.active { background: var(--bg-alt); }
+    .search-item-title { font-size: 16px; font-weight: 600; color: var(--navy); }
+    .search-item:hover .search-item-title, .search-item.active .search-item-title { color: var(--accent-dark); }
+    .search-item-meta {
+      font-size: 13px; color: var(--text-soft); margin-top: 3px;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .search-none { padding: 2rem 0; font-size: 14px; color: var(--text-soft); text-align: center; }
+     
+    .search-hits mark {
+      background: #ffe0b2; color: #e65100; font-style: normal;
+      border-bottom: 1px solid #e65100; padding: 0 1px;
+    }
+     
+    .nav-toggle {
+      display: none; width: 44px; height: 44px; padding: 0;
+      flex-direction: column; align-items: center; justify-content: center; gap: 5px;
+      background: none; border: 0; cursor: pointer;
+    }
+    .nav-toggle span {
+      display: block; width: 24px; height: 2.5px; border-radius: 2px;
+      background: var(--accent); transition: transform .25s ease, opacity .18s ease;
+    }
+
+     
+    .page-head { padding: 52px 0 38px; background: linear-gradient(135deg,var(--navy-dark),var(--navy) 70%,var(--navy-light)); }
+    .page-head h1 { font-size: 34px; color: #fff; }
+    .page-head p { color: #c3d0e2; margin-top: 8px; }
+    .group-title { font-size: 24px; color: var(--navy-dark); margin-bottom: 24px; padding-left: 14px; border-left: 5px solid var(--accent); }
+
+     
+    .people-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 50px;
+    }
+    .person-card {
+      display: flex; align-items: center; gap: 18px;
+      background: #fff; border: 1px solid var(--line); border-radius: 10px;
+      padding: 18px; text-decoration: none;
+      transition: box-shadow .22s ease, border-color .22s ease, transform .22s ease;
+    }
+    .person-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 8px 24px rgba(10,90,158,.10);
+      transform: translateY(-2px);
+    }
+    .person-card-photo {
+      width: 96px; height: 96px; object-fit: cover; border-radius: 8px; flex-shrink: 0;
+      transition: transform .22s ease, box-shadow .22s ease;
+    }
+    .person-card-photo:hover {
+      transform: scale(1.12);
+      box-shadow: 0 6px 16px rgba(10,90,158,.25);
+      position: relative; z-index: 2;
+    }
+
+
+     
+    .pub-group { margin-bottom: 46px; }
+    .pub-group-title { font-size: 22px; color: var(--navy-dark); font-weight: 700; margin: 0 0 10px; padding-left: 14px; border-left: 5px solid var(--accent); }
+    .pub-item { padding: 20px 0 22px; border-bottom: 1px solid #e9eef5; }
+    .pub-item:last-child { border-bottom: 0; }
+    .pub-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+    .pub-title { font-size: 17px; line-height: 1.6; color: var(--navy-dark); font-weight: 600; margin: 0; }
+    .pub-year { flex: none; font-size: 12px; font-weight: 700; color: #fff; background: var(--navy); padding: 3px 10px; border-radius: 20px; letter-spacing: .5px; margin-top: 3px; }
+    .pub-links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 7px 0 0; font-size: 13px; }
+    .pub-doi { color: #5b6b7f; }
+    .pub-doi a { color: var(--accent); text-decoration: none; }
+    .pub-doi a:hover { text-decoration: underline; }
+    .pub-doi-missing { color: #98a3b3; font-style: italic; }
+    .pub-pdf { display: inline-block; padding: 2px 11px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 12px; text-decoration: none; line-height: 1.6; }
+    .pub-pdf:hover { background: var(--accent); color: #fff; }
+    .pub-meta { font-size: 14px; line-height: 1.8; color: var(--text-soft); margin: 8px 0 0; }
+    .pub-meta em { font-style: italic; color: #39506e; }
+    .pub-item:hover .pub-title { color: var(--accent-dark); }
+    @media (max-width: 800px) {
+      .pub-title { font-size: 15.5px; }
+      .pub-item { padding: 16px 0 18px; }
+      .pub-group { margin-bottom: 34px; }
+    }
+
+    .act-slide, .news-slide { pointer-events: none; }
+    #hero-carousel, #act-carousel, #news-carousel { touch-action: pan-y; }
+    .hero-arrow {
+      width: 62px; height: 62px; border-radius: 50%;
+      border: 1px solid rgba(10,90,158,.18); background: #fff; color: var(--navy);
+      font-size: 34px; line-height: 1; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 20px rgba(0,20,50,.30);
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .hero-arrow:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .team-jump { display: inline-block; padding: 10px 30px; border: 1px solid var(--navy); border-radius: 999px; font-size: 15px; color: var(--navy); background: #fff; text-decoration: none; transition: background .2s ease, color .2s ease, border-color .2s ease; }
+    .team-jump:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
+
+     
+    .team-photo-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px 16px; padding: 18px 0 50px; }
+    .team-photo-row { display: contents; }
+    .team-photo-link {
+      display: block; width: 100%; box-sizing: border-box; background: #fff; padding: 5px 5px 7px; border-radius: 6px;
+      box-shadow: 0 8px 20px rgba(10,50,90,.14); line-height: 0;
+      transform: rotate(var(--rot, 0deg));
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .team-photo-link img {
+      width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover;
+      object-position: center 28%; display: block; border-radius: 3px; transition: transform .3s ease;
+    }
+    .team-photo-link:nth-child(odd) { --rot: -1.1deg; }
+    .team-photo-link:nth-child(even) { --rot: 1deg; }
+    .team-photo-link:hover {
+      transform: rotate(0deg) translateY(-4px) scale(1.02);
+      box-shadow: 0 14px 30px rgba(10,50,90,.22); position: relative; z-index: 3;
+    }
+    .team-photo-link:hover img { transform: scale(1.05); }
+      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(3) { grid-row: 1; grid-column: 8 / span 2; }
+      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(6) { grid-row: 2; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(7) { grid-row: 2; grid-column: 8 / span 2; }
+      .team-photo-link:nth-child(8) { grid-row: 2; grid-column: 10 / span 2; }
+      .team-photo-link:nth-child(9) { grid-row: 3; grid-column: 1 / span 2; }
+      .team-photo-link:nth-child(10) { grid-row: 3; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(11) { grid-row: 3; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(12) { grid-row: 3; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(13) { grid-row: 3; grid-column: 9 / span 2; }
+      .team-photo-link:nth-child(14) { grid-row: 3; grid-column: 11 / span 2; }
+      .team-photo-link:nth-child(15) { grid-row: 4; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(16) { grid-row: 4; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(17) { grid-row: 4; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(18) { grid-row: 4; grid-column: 8 / span 2; }
+      .team-photo-link:nth-child(19) { grid-row: 4; grid-column: 10 / span 2; }
+      .team-photo-link:nth-child(20) { grid-row: 5; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(21) { grid-row: 5; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(22) { grid-row: 5; grid-column: 8 / span 2; }
+    @media (max-width: 800px) {
+      .hero-arrow {
+        width: 36px; height: 36px; font-size: 20px;
+        display: none;
+        background: rgba(255,255,255,0.52);
+        border: 1px solid rgba(255,255,255,0.65);
+        box-shadow: 0 4px 14px rgba(0,20,50,.18);
+        -webkit-backdrop-filter: blur(3px);
+        backdrop-filter: blur(3px);
+      }
+      .hero-arrow:hover { background: rgba(238,108,77,0.85); color: #fff; border-color: rgba(238,108,77,0.9); }
+      .team-photo-grid { grid-template-columns: repeat(8, 1fr); gap: 10px 8px; padding: 12px 0 34px; }
+      .team-photo-link { padding: 3px 3px 5px; transform: none; box-shadow: 0 4px 12px rgba(10,50,90,.12); }
+      .team-photo-link:hover { transform: none; }
+      .team-photo-link:nth-child(odd), .team-photo-link:nth-child(even) { --rot: 0deg; }
+      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(3) { grid-row: 2; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(6) { grid-row: 3; grid-column: 1 / span 2; }
+      .team-photo-link:nth-child(7) { grid-row: 3; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(8) { grid-row: 3; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(9) { grid-row: 3; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(10) { grid-row: 4; grid-column: 1 / span 2; }
+      .team-photo-link:nth-child(11) { grid-row: 4; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(12) { grid-row: 4; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(13) { grid-row: 4; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(14) { grid-row: 5; grid-column: 1 / span 2; }
+      .team-photo-link:nth-child(15) { grid-row: 5; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(16) { grid-row: 5; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(17) { grid-row: 5; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(18) { grid-row: 6; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(19) { grid-row: 6; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(20) { grid-row: 6; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(21) { grid-row: 7; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(22) { grid-row: 7; grid-column: 5 / span 2; }
+    }
+
+    .person-card-placeholder {
+      background: linear-gradient(135deg,#dce6f2,#b8cce8);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 40px; color: var(--navy); font-weight: 600;
+    }
+    .person-card-body { min-width: 0; }
+    .person-card-name { font-size: 16px; font-weight: 600; color: var(--navy-dark); }
+    .person-card:hover .person-card-name { color: var(--accent-dark); }
+    .person-card-role {
+      font-size: 11px; color: var(--accent); font-weight: 600;
+      text-transform: uppercase; letter-spacing: .8px; margin-top: 3px;
+    }
+    .person-card-email {
+      font-size: 13px; color: var(--text-soft); margin-top: 6px; word-break: break-all;
+    }
+    @media (max-width: 800px) {
+      .people-grid { grid-template-columns: 1fr; gap: 16px; }
+      .person-card { padding: 14px; }
+      .person-card-photo { width: 72px; height: 72px; }
+    }
+
+    section { padding: 50px 0; }
+
+     
+    footer { background: var(--navy-dark); color: #ccc; padding: 40px 0 20px; margin-top: 40px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; margin-bottom: 24px; }
+    footer h4 { color: #fff; margin-bottom: 10px; font-size: 15px; }
+    footer p, footer a { font-size: 13px; color: #bbb; line-height: 1.9; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.15); padding-top: 16px; font-size: 12px; color: #888; text-align: center; }
+
+    @media (max-width: 800px) {
+      .brand-badge { height: 64px !important; margin-left: -3px !important; }
+      .brand-text { flex-direction: column; align-items: flex-start; gap: 8px; margin-left: 0; }
+      .brand-lock { width: 188px; }
+      .brand-upper { height: 50px !important; }
+      .brand-en { margin-left: 0 !important; padding-left: 14px !important; font-size: 8.5px !important; transform: translateY(2px) !important; }
+      .brand-en span:nth-child(3) { padding-left: 0 !important; }
+      .brand-en-center { padding-right: 20px !important; transform: none !important; }
+      .brand-lower { height: 11px !important; margin-left: -29px !important; }
+      .container { padding: 0 16px; }
+      .nav-top { height: 136px; }
+      .nav-bottom { height: 56px; }
+      .home-two-col { grid-template-columns: 1fr !important; }
+      .home-card { height: auto !important; }
+      .home-card-head { flex: none !important; height: 150px !important; }
+      .home-card-body { flex: none !important; overflow: visible !important; }
+      .footer-grid { grid-template-columns: 1fr; }
+
+       
+      .hero-team-slide { background-image: url('/en/images/team-hex-home-mobile.jpg') !important; background-size: contain !important; background-color: #f7f9fc !important; }
+      .nav-toggle { display: flex; }
+      #site-nav { display: none; }
+      header.nav-open #site-nav { display: block; width: 100%; }
+      header.nav-open #site-nav ul { flex-direction: column; gap: 0; }
+      header.nav-open #site-nav a { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+      .nav-search-btn { margin-left: auto; }
+      .search-modal .container { padding-top: 40px; }
+      header.nav-open .nav-toggle span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+      header.nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+      header.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+      nav {
+        position: fixed; left: 0; right: 0; top: var(--header-h, 192px); bottom: 0; margin-right: 0;
+        display: none; background: #fff;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 16px 30px rgba(10,90,158,.16);
+        overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+        padding-bottom: 40px;
+      }
+      header.nav-open nav { display: block; animation: navdrop .22s ease; }
+      nav ul { display: block; padding: 6px 16px 12px; margin-left: 0; }
+      nav li { border-bottom: 1px solid var(--line); }
+      nav li:last-child { border-bottom: 0; }
+      nav a { display: block; padding: 15px 2px; font-size: 16px; border-bottom: 0; }
+       
+      nav .dropdown { display: block; position: static; box-shadow: none; padding: 0 0 0 18px; min-width: 0; border-radius: 0; }
+      nav .dropdown li { border-bottom: 0; }
+      nav .dropdown a { font-size: 14px; color: #666; padding: 8px 0; }
+      nav li.has-dropdown > a .caret { display: none; }
+
+    }
+    @keyframes navdrop {
+      from { opacity: 0; transform: translateY(-6px); }
+      to   { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="container nav-top">
+    <div class="logo brandlock">
+      <a href="/en/" class="brand-link">
+        <div class="brand-text">
+          <div class="brand-lock">
+            <img src="/en/images/logo-upper.png?v=3" alt="RI-AISO" class="brand-upper">
+            <img src="/en/images/logo-lower.png?v=3" alt="空域融合安全运行研究院" class="brand-lower">
+          </div>
+          <div class="brand-en"><span>Research Institute</span><span class="brand-en-center">of</span><span>Airspace Integration</span><span class="brand-en-center">and</span><span>Safe Operations</span></div>
+        </div>
+      </a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="container nav-bottom">
+    <nav id="site-nav">
+      <ul>
+        
+        
+        
+        <li><a href="/en/" >Home</a></li>
+        
+        
+        
+        <li class="has-dropdown">
+          <a href="/en/team/" >People <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="/en/team/?panel=faculty">Faculty</a></li>
+            <li><a href="/en/team/?panel=students">Students</a></li>
+            <li><a href="/en/team/?panel=collaborators">Collaborators</a></li>
+          </ul>
+        </li>
+        
+        
+        
+        <li class="has-dropdown">
+          <a href="/en/research/" >Research <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="/en/research/risk-analytics/">Risk Analytics</a></li>
+            <li><a href="/en/research/safe-separation/">Safe Separation</a></li>
+            <li><a href="/en/research/intelligent-operations/">Intelligent Operations</a></li>
+            <li><a href="/en/research/heterogeneous-collaboration/">Heterogeneous Collaboration</a></li>
+          </ul>
+        </li>
+        
+        
+        
+        <li><a href="/en/publications/" >Publications</a></li>
+        
+        
+        
+        <li class="has-dropdown">
+          <a href="/en/activities/" >Activities <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="/en/activities/#research">Events</a></li>
+            <li><a href="/en/activities/#team">Team Building</a></li>
+          </ul>
+        </li>
+        
+        
+        
+        <li><a href="/en/news/" >News</a></li>
+        
+        
+        
+        <li class="has-dropdown">
+          <a href="/en/conferences/" >Conferences <span class="caret">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="/en/conferences/asset-2027/">ASSET 2027</a></li>
+          </ul>
+        </li>
+        
+        
+      </ul>
+    </nav>
+    <a href="https://ri-aiso.github.io/" class="lang-switch" aria-label="Chinese version"
+       style="margin-left:auto;font-size:15px;color:#555;text-decoration:none;padding:6px 14px;border:1px solid #d9e0e8;border-radius:4px;white-space:nowrap;line-height:1;">中文版</a>
+    <button class="nav-search-btn" type="button" id="search-open" aria-label="Search" aria-controls="search" style="margin-left:10px;">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="header-line" aria-hidden="true"></div>
+</header>
+
+  <main>
+
+<section>
+  <div class="container" style="max-width:800px;">
+    <a href="/en/news" style="font-size:14px;color:var(--accent);">← Back</a>
+    <h1 style="font-size:30px;color:var(--navy-dark);margin:20px 0 8px;">Inaugural ASSET 2026 Workshop Held in Tianjin</h1>
+    <div style="font-size:14px;color:var(--text-soft);margin-bottom:24px;">Jul 18, 2026</div>
+    <div style="line-height:1.9;font-size:16px;"><p>The inaugural Autonomous Systems for Sustainable &amp; Emerging Transport 2026 (ASSET 2026) workshop was held in Tianjin on July 17–18, 2026. Co-hosted by the College of Air Traffic Management and the Research Institute of Airspace Integration and Safe Operations (RI-AISO) of Civil Aviation University of China, together with the School of Vehicle and Mobility of Tsinghua University, the workshop brought together more than 150 experts, delegates and young scholars from over 20 universities, including Tsinghua University, the University of Science and Technology of China, Sun Yat-sen University and Tongji University.</p>
+<figure style="margin:18px 0;"><img src="/en/images/news/2026-07-18-asset-1.jpg" alt="ASSET 2026 group photo" style="width:100%;border-radius:8px;"><figcaption style="font-size:13px;color:var(--text-soft);text-align:center;margin-top:6px;">Group photo of the ASSET 2026 workshop</figcaption></figure>
+<p>The workshop aimed to provide a high-quality academic platform for in-depth exchange on autonomous systems, intelligent transportation and emerging mobility, and to promote discussion among faculty, researchers and graduate students on the preparation of future international conferences, academic collaboration and the sharing of the latest research results.</p>
+<figure style="margin:18px 0;"><img src="/en/images/news/2026-07-18-asset-2.jpg" alt="Delegates group photo" style="width:100%;border-radius:8px;"><figcaption style="font-size:13px;color:var(--text-soft);text-align:center;margin-top:6px;">Group photo of the delegates</figcaption></figure>
+<p>In the keynote session, Prof. Ke Han from Southwest Jiaotong University spoke on “AI-Enhanced Urban Environmental Monitoring and Governance”, sharing frontier research and practical solutions for intelligent management and control. Prof. Quan Quan from Beihang University addressed “Control and Performance of Lifting-Wing Multicopters”, focusing on core control technologies and performance optimization for lifting-wing multicopters and elaborating on dynamic control models, performance iteration and scenario-based advantages of the new aircraft configuration.</p>
+<figure style="margin:18px 0;"><img src="/en/images/news/2026-07-18-asset-3.jpg" alt="Keynote speakers and delegates" style="width:100%;border-radius:8px;"><figcaption style="font-size:13px;color:var(--text-soft);text-align:center;margin-top:6px;">Keynote speakers with delegates</figcaption></figure>
+<p>Benchmarking international standards, the workshop provided a high-quality academic exchange platform open to graduate students and young faculty, helping participants present frontier research, broaden academic horizons and promote in-depth collaboration among universities and research institutes. Seven technical sessions were organized, including aviation system development and simulation and intelligent anomaly perception; 28 young master&rsquo;s and doctoral students gave presentations on their latest research in emerging transportation technologies.</p>
+</div>
+  </div>
+</section>
+
+</main>
+  <footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>RI-AISO Lab</h4>
+        <p>
+          Research Institute of Airspace Integration and Safe Operations<br>
+          Civil Aviation University of China
+        </p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>
+          Address: 2898 Jinbei Road, Dongli District, Tianjin, China<br>
+          Email: contact@ri-iso.cauc.edu.cn
+        </p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <p>
+          <a href="/en/team/">Team Members</a><br>
+          <a href="/en/research/">Research</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 RI-AISO Lab, Civil Aviation University of China. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+
+  
+  <aside class="search-modal" id="search" aria-label="Search">
+    <div class="container">
+      <section class="search-header">
+        <div class="search-header-top">
+          <h1>Search</h1>
+          <button type="button" class="search-close" id="search-close" aria-label="Close search">×</button>
+        </div>
+        <div id="search-box">
+          <svg class="search-magnifier" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" id="search-query" placeholder="search..." autocomplete="off" spellcheck="false" aria-label="Search site">
+        </div>
+      </section>
+      <section class="search-hits" id="search-hits"></section>
+    </div>
+  </aside>
+
+  <script>
+     
+    (function () {
+      var header = document.querySelector('header');
+      var toggle = document.querySelector('.nav-toggle');
+      if (!header || !toggle) return;
+      var root = document.documentElement;
+      function syncHeaderHeight() {
+        root.style.setProperty('--header-h', header.offsetHeight + 'px');
+      }
+      syncHeaderHeight();
+      function setOpen(open) {
+        header.classList.toggle('nav-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        syncHeaderHeight();
+        document.body.style.overflow = (open && window.innerWidth <= 800) ? 'hidden' : '';
+      }
+      toggle.addEventListener('click', function () {
+        setOpen(!header.classList.contains('nav-open'));
+      });
+      document.addEventListener('click', function (e) {
+        if (header.classList.contains('nav-open') && !header.contains(e.target)) setOpen(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') setOpen(false);
+      });
+      window.addEventListener('resize', function () {
+        syncHeaderHeight();
+        if (window.innerWidth > 800) setOpen(false);
+      });
+    })();
+  </script>
+  <script src="/en/js/fuse.min.js"></script>
+  <script src="/en/js/search.js"></script>
+</body>
+</html>

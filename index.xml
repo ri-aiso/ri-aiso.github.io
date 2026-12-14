@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>RI-AISO 实验室</title>
+		<link>https://ri-aiso.github.io/</link>
+		<description>Recent content on RI-AISO 实验室</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>风险解析</title>
+				<link>https://ri-aiso.github.io/research/risk-analytics/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/risk-analytics/</guid>
+				<description>&lt;p&gt;面向低空与融合空域，研究运行风险建模、eVTOL 穿越跑道延长线安全评估、陆海无人机风险评估及风险校准方法，构建可量化、可解释的风险基线与安全阈值。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>赵嶷飞</title>
+				<link>https://ri-aiso.github.io/team/zhaoyf/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/zhaoyf/</guid>
+				<description>&lt;p&gt;赵嶷飞，教授、博士生导师，中国民航大学党委常委、统战部长，国家“万人计划”科技创新领军人才、科技部中青年科技创新领军人才、民航科技创新领军人才，担任国家空管委、天津市、民航局重点实验室主任。&lt;/p&gt;&#xA;&lt;p&gt;近 5 年主持国家重点研发计划项目 2 项，经费共计 2.97 亿元；2021 年获中国航空运输协会民航科学技术奖一等奖（排名第一），2022 年获天津市教学成果一等奖（排名第一）。&lt;/p&gt;&#xA;&lt;p&gt;作为国家空管专家咨询委员会委员，被指定为国际民航组织（ICAO）先进空中出行研究小组（AAM/SG）中国唯一正式代表，全面对接国际低空研究发展前沿；作为民航局无人机运行专家成员，指导国内多个民用无人驾驶航空试验基地（试验区）建设，并作为主要发起人成立飞联网联盟与民航飞联网产业技术创新战略联盟。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>陈仔燕</title>
+				<link>https://ri-aiso.github.io/team/chenziyan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/chenziyan/</guid>
+				<description>&lt;p&gt;交通科学与工程学院2025级博士研究生。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;论文&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;Chen, Z., Xiao, X., Liu, M., Zhao, D., &amp;amp; Low, K. H. (2026). A preliminary framework for UAV separation minima and tactical thresholds. In AIAA AVIATION Forum. &lt;a href=&#34;https://doi.org/10.2514/6.2026-4077&#34;&gt;https://doi.org/10.2514/6.2026-4077&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Chen, Z., Zhao, Y., Wang, X., Dai, W., &amp;amp; Low, K. H. (2026). Unified separation assurance for multi-UAV operations: Risk-calibrated baselines and fault-aware adaptive resolution. In Proceedings of the 35th Congress of the International Council of the Aeronautical Sciences (ICAS 2026).&lt;/li&gt;&#xA;&lt;li&gt;王兴隆, &amp;amp; 陈仔燕. (2023). 基于U-ResNet的机场视频图像能见度检测. 计算机仿真, 40(2), 52–56, 389.&lt;/li&gt;&#xA;&lt;li&gt;王兴隆, 陈仔燕, &amp;amp; 刘岩. (2022). 基于组合赋权法的空管监视信息质量评估. 中国安全科学学报, 32(1), 41–50.&lt;/li&gt;&#xA;&lt;li&gt;Wang, X., Chen, Z., &amp;amp; Li, K. (2022). Quantifying the resilience performance of airport flight operation to severe weather. Aerospace, 9(7), Article 344.&lt;/li&gt;&#xA;&lt;li&gt;王兴隆, 石宗北, &amp;amp; 陈仔燕. (2021). 空中交通网络模体识别及子图结构韧性评估. 航空学报, 42(7), 558–568.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>陈瀚</title>
+				<link>https://ri-aiso.github.io/team/chenhan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/chenhan/</guid>
+				<description>&lt;p&gt;空管学院2024级硕士研究生。个人成果：2024 年学业一等奖学金、国家奖学金。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>安全间隔</title>
+				<link>https://ri-aiso.github.io/research/safe-separation/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/safe-separation/</guid>
+				<description>&lt;p&gt;研究多无人机统一安全间隔保障、间隔标准与战术阈值、冲突探测与解脱、故障感知的间隔保持，建立从运行风险到安全间隔的映射与验证方法。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>安心</title>
+				<link>https://ri-aiso.github.io/team/anxin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/anxin/</guid>
+				<description>&lt;p&gt;空管学院2026级博士研究生。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;论文&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;魏志强, 安心. 基于值迭代的无人机动态避撞优化方法[J]. 交通运输工程学报, 2026.&lt;/li&gt;&#xA;&lt;li&gt;魏志强, 安心. eVTOL 穿越机场下滑道的安全区域计算分析[J]. 飞行力学, 2026.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;strong&gt;专利&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;中国民航大学. 一种 eVTOL 航空器跨越跑道延长线的安全评估方法: 202511554327.8[P]. 2026-02-06.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;strong&gt;奖学金&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;中国民航大学研究生入学一等奖学金、研究生学业一等奖学金。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>王兴隆</title>
+				<link>https://ri-aiso.github.io/team/wangxl/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/wangxl/</guid>
+				<description>&lt;p&gt;王兴隆，教授、硕士生导师，民航科技创新拔尖人才、航空学会航电与空管分会优秀青年学者、民航大学蓝天青年学者，民航飞联网重点实验室主任。&lt;/p&gt;&#xA;&lt;p&gt;长期深耕航空复杂网络态势感知、民航飞联网智慧运行与低空运行保障等前沿领域。主持国家重点研发计划课题 2 项、国家自然科学基金面上项目 2 项，发表学术论文 50 余篇，获授权发明专利 8 件；相关成果获中国智能交通协会科技二等奖（排名第一）及多项民航局科技奖励。&lt;/p&gt;&#xA;&lt;p&gt;主要研究方向包括：航空复杂网络态势感知与风险识别、民航飞联网、机场飞行区安全韧性。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>郝旸楠</title>
+				<link>https://ri-aiso.github.io/team/haoyangnan/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/haoyangnan/</guid>
+				<description>&lt;p&gt;空管学院2025级硕士研究生。个人成果：2025–2026 学年学业奖学金一等奖。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>智能运行</title>
+				<link>https://ri-aiso.github.io/research/intelligent-operations/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/intelligent-operations/</guid>
+				<description>&lt;p&gt;基于人工智能与优化算法，研究低空航路网络构型、UAM 网络规划、动态避碰与流量决策，提升大规模异构飞行下的运行效率与网络韧性。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>王鑫磊</title>
+				<link>https://ri-aiso.github.io/team/wangxinlei/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/wangxinlei/</guid>
+				<description>&lt;p&gt;空管学院2025级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>罗锦发</title>
+				<link>https://ri-aiso.github.io/team/low/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/low/</guid>
+				<description>&lt;p&gt;罗锦发教授是中国民航大学空域融合安全运行研究院（RI-AISO）特聘教授。&lt;/p&gt;&#xA;&lt;p&gt;加入中国民航大学前，曾任新加坡南洋理工大学（NTU）机械与航空航天工程学院教授（1988–2023），并担任 NTU 空中交通管理研究中心（ATMRI）无人机系统项目主任（2018–2023）。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;荣誉与任职&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;全球 UTM 协会荣誉会员（瑞士）&lt;/li&gt;&#xA;&lt;li&gt;入选斯坦福大学&amp;quot;全球前 2% 顶尖科学家&amp;quot;（2019–2025）&lt;/li&gt;&#xA;&lt;li&gt;项目负责人（2000–2023）：完成 22 项科研项目，累计经费超过 2500 万新元&lt;/li&gt;&#xA;&lt;li&gt;15 个国际期刊副主编（2000–2023）&lt;/li&gt;&#xA;&lt;li&gt;新加坡航空航天工程学会荣誉会士&lt;/li&gt;&#xA;&lt;li&gt;新加坡企业发展局企业发展项目（协同创新项目）技术评审专家&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;联系方式&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;邮箱：kinhuatlow@outlook.com&lt;/li&gt;&#xA;&lt;li&gt;电话：+86 18594288342；+65 93662853&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>异构协同</title>
+				<link>https://ri-aiso.github.io/research/heterogeneous-collaboration/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/heterogeneous-collaboration/</guid>
+				<description>&lt;p&gt;研究有人/无人、eVTOL、无人机与地面系统的多主体协同，覆盖低空物流双层航路网、多模式衔接与异构系统互操作，支撑融合空域一体化运行。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>刘锐</title>
+				<link>https://ri-aiso.github.io/team/liurui/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/liurui/</guid>
+				<description>&lt;p&gt;空管学院2025级硕士研究生。个人成果：两篇 AIAA 会议论文。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>戴玮</title>
+				<link>https://ri-aiso.github.io/team/dai/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/dai/</guid>
+				<description>&lt;p&gt;戴玮，博士，教授，博士研究生导师，中国民航大学青年拔尖人才。博士毕业于新加坡南洋理工大学机械与航空工程学院，本科、硕士毕业于天津大学自动化学院。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>王思雨</title>
+				<link>https://ri-aiso.github.io/team/wangsiyu/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/wangsiyu/</guid>
+				<description>&lt;p&gt;空管学院2025级硕士研究生。个人成果：中国民航大学2025级入学奖学金一等奖。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>王立超</title>
+				<link>https://ri-aiso.github.io/team/wanglc/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/wanglc/</guid>
+				<description>&lt;p&gt;王立超，博士，副教授，硕士研究生导师。2024 年 12 月博士毕业于东南大学交通运输工程专业，2022 年 10 月至 2023 年 10 月于瑞典查尔姆斯理工大学联合培养，2024 年 12 月进入中国民航大学工作。发表论文近 20 篇（包括 IEEE TITS、Journal of ITS、中国公路学报、交通运输工程学报等国内外核心刊物及 TRB 等权威国际会议论文），获国家发明专利授权 10 余项。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>王晶</title>
+				<link>https://ri-aiso.github.io/team/wangjing/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/wangjing/</guid>
+				<description>&lt;p&gt;空管学院2025级硕士研究生。个人成果：中国民航大学研究生入学奖学金三等；中国民航大学研究生学业奖学金三等。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>姜高扬</title>
+				<link>https://ri-aiso.github.io/team/jiang/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/jiang/</guid>
+				<description>&lt;p&gt;姜高扬老师长期从事空中交通管理系统仿真相关研究，研究方向涵盖塔台运行行为模拟、近距平行跑道容量建模，以及基于空中交通复杂度的大规模航迹优化。&lt;/p&gt;&#xA;&lt;p&gt;个人照片、职称与详细履历待补充。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>赵棣圣</title>
+				<link>https://ri-aiso.github.io/team/zhaodisheng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/zhaodisheng/</guid>
+				<description>&lt;p&gt;航空工程学院2025级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>张凯欣</title>
+				<link>https://ri-aiso.github.io/team/zhangkaixin/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/zhangkaixin/</guid>
+				<description>&lt;p&gt;航空工程学院2025级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>赵彦鹏</title>
+				<link>https://ri-aiso.github.io/team/zhaoyanpeng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/zhaoyanpeng/</guid>
+				<description>&lt;p&gt;航空工程学院2025级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>洪雪妮</title>
+				<link>https://ri-aiso.github.io/team/hongxueni/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/hongxueni/</guid>
+				<description>&lt;p&gt;空管学院2026级硕士研究生。个人成果：中国民航大学研究生入学奖学金一等。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>桂贤</title>
+				<link>https://ri-aiso.github.io/team/guixian/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/guixian/</guid>
+				<description>&lt;p&gt;空管学院2026级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>马芝明</title>
+				<link>https://ri-aiso.github.io/team/mazhiming/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/mazhiming/</guid>
+				<description>&lt;p&gt;航空工程学院2026级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>侯泽阳</title>
+				<link>https://ri-aiso.github.io/team/houzeyang/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/houzeyang/</guid>
+				<description>&lt;p&gt;航空学院2026级硕士研究生。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>朱永峰</title>
+				<link>https://ri-aiso.github.io/team/zhuyongfeng/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/team/zhuyongfeng/</guid>
+				<description>&lt;p&gt;空中交通管理学院交通运输工程学硕一年级。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>ASSET 2027 Call For Paper</title>
+				<link>https://ri-aiso.github.io/conferences/asset-2027/call-for-papers/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/conferences/asset-2027/call-for-papers/</guid>
+				<description>ASSET 2027 — Autonomous Systems for Sustainable &amp;amp; Emerging Transport, October 2027.</description>
+			</item>
+			<item>
+				<title>2026级研究生赴长沙中南大学与国防科技大学实验室交流学习</title>
+				<link>https://ri-aiso.github.io/activities/2026-11-02-changsha-visit/</link>
+				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-11-02-changsha-visit/</guid>
+				<description>11 月 2 日至 3 日，罗锦发教授率四名研一同学访问中南大学无人机实验室与国防科技大学智能科学学院，开展专题报告与学术交流。</description>
+			</item>
+			<item>
+				<title>2026级研究生参加2026国际交叉学大会</title>
+				<link>https://ri-aiso.github.io/activities/2026-10-30-iccs/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-10-30-iccs/</guid>
+				<description>罗锦发老师率桂贤、朱永峰、马芝明、侯泽阳四名研一同学赴湖南张家界参加 2026 国际交叉学大会，带领学生听取英文学术报告、拓宽国际视野。</description>
+			</item>
+			<item>
+				<title>庆祝中秋佳节</title>
+				<link>https://ri-aiso.github.io/activities/2026-09-24-midautumn/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/activities/2026-09-24-midautumn/</guid>
+				<description>RI-AISO 师生齐聚一堂，举办中秋佳节庆祝活动，老师们准备月饼和水果，与同学们畅聊学习生活、分享美食。</description>
+			</item>
+			<item>
+				<title>2025级博士生陈仔燕赴澳大利亚悉尼参加第35届ICAS</title>
+				<link>https://ri-aiso.github.io/news/2026-09-18-icas/</link>
+				<pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/news/2026-09-18-icas/</guid>
+				<description>2026 年 9 月 13 日至 18 日，戴玮老师、罗锦发老师与 2025 级博士生陈仔燕赴澳大利亚悉尼参加第 35 届国际航空科学大会（ICAS 2026），陈仔燕以第一作者身份作论文报告。</description>
+			</item>
+			<item>
+				<title>首届自主系统赋能可持续新兴交通研讨会在津举行</title>
+				<link>https://ri-aiso.github.io/news/2026-07-18-asset/</link>
+				<pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/news/2026-07-18-asset/</guid>
+				<description>2026 年 7 月 17—18 日，首届 ASSET 2026 研讨会在天津举行，由中国民航大学空管学院、空域融合安全运行研究院与清华大学车辆与运载学院联合主办，150 余位专家代表和青年学者参会。</description>
+			</item>
+	</channel>
+</rss>

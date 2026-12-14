@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>新闻动态 on RI-AISO 实验室</title>
+		<link>https://ri-aiso.github.io/news/</link>
+		<description>Recent content in 新闻动态 on RI-AISO 实验室</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Sep 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/news/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2025级博士生陈仔燕赴澳大利亚悉尼参加第35届ICAS</title>
+				<link>https://ri-aiso.github.io/news/2026-09-18-icas/</link>
+				<pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/news/2026-09-18-icas/</guid>
+				<description>2026 年 9 月 13 日至 18 日，戴玮老师、罗锦发老师与 2025 级博士生陈仔燕赴澳大利亚悉尼参加第 35 届国际航空科学大会（ICAS 2026），陈仔燕以第一作者身份作论文报告。</description>
+			</item>
+			<item>
+				<title>首届自主系统赋能可持续新兴交通研讨会在津举行</title>
+				<link>https://ri-aiso.github.io/news/2026-07-18-asset/</link>
+				<pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/news/2026-07-18-asset/</guid>
+				<description>2026 年 7 月 17—18 日，首届 ASSET 2026 研讨会在天津举行，由中国民航大学空管学院、空域融合安全运行研究院与清华大学车辆与运载学院联合主办，150 余位专家代表和青年学者参会。</description>
+			</item>
+	</channel>
+</rss>

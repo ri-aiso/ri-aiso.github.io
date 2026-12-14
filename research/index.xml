@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>研究方向 on RI-AISO 实验室</title>
+		<link>https://ri-aiso.github.io/research/</link>
+		<description>Recent content in 研究方向 on RI-AISO 实验室</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 06 Oct 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/research/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>风险解析</title>
+				<link>https://ri-aiso.github.io/research/risk-analytics/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/risk-analytics/</guid>
+				<description>&lt;p&gt;面向低空与融合空域，研究运行风险建模、eVTOL 穿越跑道延长线安全评估、陆海无人机风险评估及风险校准方法，构建可量化、可解释的风险基线与安全阈值。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>安全间隔</title>
+				<link>https://ri-aiso.github.io/research/safe-separation/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/safe-separation/</guid>
+				<description>&lt;p&gt;研究多无人机统一安全间隔保障、间隔标准与战术阈值、冲突探测与解脱、故障感知的间隔保持，建立从运行风险到安全间隔的映射与验证方法。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>智能运行</title>
+				<link>https://ri-aiso.github.io/research/intelligent-operations/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/intelligent-operations/</guid>
+				<description>&lt;p&gt;基于人工智能与优化算法，研究低空航路网络构型、UAM 网络规划、动态避碰与流量决策，提升大规模异构飞行下的运行效率与网络韧性。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>异构协同</title>
+				<link>https://ri-aiso.github.io/research/heterogeneous-collaboration/</link>
+				<pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/research/heterogeneous-collaboration/</guid>
+				<description>&lt;p&gt;研究有人/无人、eVTOL、无人机与地面系统的多主体协同，覆盖低空物流双层航路网、多模式衔接与异构系统互操作，支撑融合空域一体化运行。&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

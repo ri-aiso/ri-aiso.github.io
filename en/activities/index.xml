@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Activities on RI-AISO Lab</title>
+		<link>https://ri-aiso.github.io/en/activities/</link>
+		<description>Recent content in Activities on RI-AISO Lab</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://ri-aiso.github.io/en/activities/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026 Graduate Students Visit Labs at Central South University and NUDT in Changsha</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-11-02-changsha-visit/</link>
+				<pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-11-02-changsha-visit/</guid>
+				<description>On November 2–3, Prof. Kin Huat Low led four first-year master&amp;rsquo;s students to the UAV laboratory of Central South University and the College of Intelligent Science of NUDT for talks and academic exchange.</description>
+			</item>
+			<item>
+				<title>2026 Graduate Students Attend Interdiscipline 2026</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-10-30-iccs/</link>
+				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-10-30-iccs/</guid>
+				<description>Prof. Kin Huat Low led four first-year master&amp;rsquo;s students to Zhangjiajie, Hunan for Interdiscipline 2026, guiding them through English academic presentations and broadening their international perspective.</description>
+			</item>
+			<item>
+				<title>Mid-Autumn Festival Celebration</title>
+				<link>https://ri-aiso.github.io/en/activities/2026-09-24-midautumn/</link>
+				<pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
+				<guid>https://ri-aiso.github.io/en/activities/2026-09-24-midautumn/</guid>
+				<description>RI-AISO faculty and students gathered to celebrate the Mid-Autumn Festival, sharing mooncakes and fruit while chatting about study and life.</description>
+			</item>
+	</channel>
+</rss>
