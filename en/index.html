@@ -216,6 +216,14 @@
       .pub-group { margin-bottom: 34px; }
     }
 
+    @media (max-width: 800px) {
+      #hero-carousel[data-active="1"] { height: 520px !important; }
+      .hero-asset-slide { background-size: contain !important; background-position: center top !important; background-color: #0b2d52 !important; }
+      .hero-asset-slide .hero-asset-eyebrow { font-size: 20px !important; letter-spacing: 3px !important; margin-bottom: 10px !important; }
+      .hero-asset-slide .hero-asset-title { font-size: 24px !important; line-height: 1.3 !important; }
+      .hero-asset-slide > div { padding: 28px 0 40px !important; }
+    }
+
     .act-slide, .news-slide { pointer-events: none; }
     #hero-carousel, #act-carousel, #news-carousel { touch-action: pan-y; }
     .hero-arrow {
@@ -489,7 +497,7 @@
   <main>
 
 
-<div id="hero-carousel" style="position:relative;height:760px;overflow:hidden;background:var(--navy-dark);">
+<div id="hero-carousel" data-active="0" style="position:relative;height:760px;overflow:hidden;background:var(--navy-dark);">
 
   <div class="hero-slide" style="position:absolute;inset:0;opacity:1;transition:opacity .8s;background:var(--bg-alt);display:flex;align-items:center;">
     <div class="container" style="text-align:center;max-width:840px;">
@@ -505,11 +513,11 @@
     </div>
   </div>
 
-  <div class="hero-slide" style="position:absolute;inset:0;opacity:0;transition:opacity .8s;background:url('/en/images/asset-2026-workshop.jpg') center/cover no-repeat;display:flex;align-items:flex-end;pointer-events:none;">
+  <div class="hero-slide hero-asset-slide" style="position:absolute;inset:0;opacity:0;transition:opacity .8s;background:url('/en/images/asset-2026-workshop.jpg') center/cover no-repeat;display:flex;align-items:flex-end;pointer-events:none;">
     <div style="width:100%;padding:60px 0 70px;background:linear-gradient(to top,rgba(10,90,158,0.88) 0%,rgba(10,90,158,0.25) 70%,rgba(10,90,158,0) 100%);">
       <div class="container" style="text-align:center;max-width:900px;">
-        <div style="font-size:13px;letter-spacing:5px;color:var(--accent);font-weight:600;margin-bottom:14px;">ASSET 2026 WORKSHOP</div>
-        <h1 style="font-size:42px;color:#fff;font-weight:800;line-height:1.3;">Autonomous Systems for Sustainable &amp; Emerging Transport</h1>
+        <div class="hero-asset-eyebrow" style="font-size:13px;letter-spacing:5px;color:var(--accent);font-weight:600;margin-bottom:14px;">ASSET 2026 WORKSHOP</div>
+        <h1 class="hero-asset-title" style="font-size:42px;color:#fff;font-weight:800;line-height:1.3;">Autonomous Systems for Sustainable &amp; Emerging Transport</h1>
       </div>
     </div>
   </div>
@@ -615,6 +623,7 @@
     heroSlides[heroCur].style.pointerEvents = 'none';
     heroDots[heroCur].style.background = 'rgba(255,255,255,0.4)';
     heroCur = i;
+    document.getElementById('hero-carousel').setAttribute('data-active', i);
     heroSlides[heroCur].style.opacity = 1;
     
     heroSlides[heroCur].style.pointerEvents = (i === 0) ? 'auto' : 'none';
