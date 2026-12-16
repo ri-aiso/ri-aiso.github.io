@@ -240,7 +240,7 @@
     .team-jump:hover { background: var(--navy); color: #fff; border-color: var(--navy); }
 
      
-    .team-photo-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px 16px; padding: 18px 0 50px; }
+    .team-photo-grid { display: grid; grid-template-columns: repeat(14, 1fr); gap: 18px 16px; padding: 18px 0 50px; }
     .team-photo-row { display: contents; }
     .team-photo-link {
       display: block; width: 100%; box-sizing: border-box; background: #fff; padding: 5px 5px 7px; border-radius: 6px;
@@ -259,28 +259,29 @@
       box-shadow: 0 14px 30px rgba(10,50,90,.22); position: relative; z-index: 3;
     }
     .team-photo-link:hover img { transform: scale(1.05); }
-      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(3) { grid-row: 1; grid-column: 8 / span 2; }
-      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 2 / span 2; }
-      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(6) { grid-row: 2; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(7) { grid-row: 2; grid-column: 8 / span 2; }
-      .team-photo-link:nth-child(8) { grid-row: 2; grid-column: 10 / span 2; }
+      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(3) { grid-row: 1; grid-column: 9 / span 2; }
+      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(6) { grid-row: 2; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(7) { grid-row: 2; grid-column: 9 / span 2; }
+      .team-photo-link:nth-child(8) { grid-row: 2; grid-column: 11 / span 2; }
       .team-photo-link:nth-child(9) { grid-row: 3; grid-column: 1 / span 2; }
       .team-photo-link:nth-child(10) { grid-row: 3; grid-column: 3 / span 2; }
       .team-photo-link:nth-child(11) { grid-row: 3; grid-column: 5 / span 2; }
       .team-photo-link:nth-child(12) { grid-row: 3; grid-column: 7 / span 2; }
       .team-photo-link:nth-child(13) { grid-row: 3; grid-column: 9 / span 2; }
       .team-photo-link:nth-child(14) { grid-row: 3; grid-column: 11 / span 2; }
-      .team-photo-link:nth-child(15) { grid-row: 4; grid-column: 2 / span 2; }
-      .team-photo-link:nth-child(16) { grid-row: 4; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(17) { grid-row: 4; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(18) { grid-row: 4; grid-column: 8 / span 2; }
-      .team-photo-link:nth-child(19) { grid-row: 4; grid-column: 10 / span 2; }
-      .team-photo-link:nth-child(20) { grid-row: 5; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(21) { grid-row: 5; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(22) { grid-row: 5; grid-column: 8 / span 2; }
+      .team-photo-link:nth-child(15) { grid-row: 3; grid-column: 13 / span 2; }
+      .team-photo-link:nth-child(16) { grid-row: 4; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(17) { grid-row: 4; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(18) { grid-row: 4; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(19) { grid-row: 4; grid-column: 9 / span 2; }
+      .team-photo-link:nth-child(20) { grid-row: 4; grid-column: 11 / span 2; }
+      .team-photo-link:nth-child(21) { grid-row: 5; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(22) { grid-row: 5; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(23) { grid-row: 5; grid-column: 9 / span 2; }
     @media (max-width: 800px) {
       .hero-arrow {
         width: 36px; height: 36px; font-size: 20px;
@@ -292,32 +293,33 @@
         backdrop-filter: blur(3px);
       }
       .hero-arrow:hover { background: rgba(238,108,77,0.85); color: #fff; border-color: rgba(238,108,77,0.9); }
-      .team-photo-grid { grid-template-columns: repeat(8, 1fr); gap: 10px 8px; padding: 12px 0 34px; }
+      .team-photo-grid { grid-template-columns: repeat(10, 1fr); gap: 10px 8px; padding: 12px 0 34px; }
       .team-photo-link { padding: 3px 3px 5px; transform: none; box-shadow: 0 4px 12px rgba(10,50,90,.12); }
       .team-photo-link:hover { transform: none; }
       .team-photo-link:nth-child(odd), .team-photo-link:nth-child(even) { --rot: 0deg; }
-      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 3 / span 2; }
-      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 5 / span 2; }
-      .team-photo-link:nth-child(3) { grid-row: 2; grid-column: 2 / span 2; }
-      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(6) { grid-row: 3; grid-column: 1 / span 2; }
-      .team-photo-link:nth-child(7) { grid-row: 3; grid-column: 3 / span 2; }
-      .team-photo-link:nth-child(8) { grid-row: 3; grid-column: 5 / span 2; }
-      .team-photo-link:nth-child(9) { grid-row: 3; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(1) { grid-row: 1; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(2) { grid-row: 1; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(3) { grid-row: 2; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(4) { grid-row: 2; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(5) { grid-row: 2; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(6) { grid-row: 3; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(7) { grid-row: 3; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(8) { grid-row: 3; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(9) { grid-row: 3; grid-column: 8 / span 2; }
       .team-photo-link:nth-child(10) { grid-row: 4; grid-column: 1 / span 2; }
       .team-photo-link:nth-child(11) { grid-row: 4; grid-column: 3 / span 2; }
       .team-photo-link:nth-child(12) { grid-row: 4; grid-column: 5 / span 2; }
       .team-photo-link:nth-child(13) { grid-row: 4; grid-column: 7 / span 2; }
-      .team-photo-link:nth-child(14) { grid-row: 5; grid-column: 1 / span 2; }
-      .team-photo-link:nth-child(15) { grid-row: 5; grid-column: 3 / span 2; }
-      .team-photo-link:nth-child(16) { grid-row: 5; grid-column: 5 / span 2; }
-      .team-photo-link:nth-child(17) { grid-row: 5; grid-column: 7 / span 2; }
-      .team-photo-link:nth-child(18) { grid-row: 6; grid-column: 2 / span 2; }
-      .team-photo-link:nth-child(19) { grid-row: 6; grid-column: 4 / span 2; }
-      .team-photo-link:nth-child(20) { grid-row: 6; grid-column: 6 / span 2; }
-      .team-photo-link:nth-child(21) { grid-row: 7; grid-column: 3 / span 2; }
-      .team-photo-link:nth-child(22) { grid-row: 7; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(14) { grid-row: 4; grid-column: 9 / span 2; }
+      .team-photo-link:nth-child(15) { grid-row: 5; grid-column: 2 / span 2; }
+      .team-photo-link:nth-child(16) { grid-row: 5; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(17) { grid-row: 5; grid-column: 6 / span 2; }
+      .team-photo-link:nth-child(18) { grid-row: 5; grid-column: 8 / span 2; }
+      .team-photo-link:nth-child(19) { grid-row: 6; grid-column: 3 / span 2; }
+      .team-photo-link:nth-child(20) { grid-row: 6; grid-column: 5 / span 2; }
+      .team-photo-link:nth-child(21) { grid-row: 6; grid-column: 7 / span 2; }
+      .team-photo-link:nth-child(22) { grid-row: 7; grid-column: 4 / span 2; }
+      .team-photo-link:nth-child(23) { grid-row: 7; grid-column: 6 / span 2; }
     }
 
     .person-card-placeholder {
